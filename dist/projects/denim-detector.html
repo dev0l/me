@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denim Detector — Marcus Mobark | dev0l</title>
+  <meta name="description" content="An accidental call prompted a pocket-sized sensor experiment.">
+  <meta name="theme-color" content="#0B0E10">
+  <link rel="canonical" href="https://www.dev0l.com/projects/denim-detector.html">
+  <meta property="og:title" content="Denim Detector — Marcus Mobark | dev0l">
+  <meta property="og:description" content="An accidental call prompted a pocket-sized sensor experiment.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.dev0l.com/folio/media/denim-sensor-alert.webp">
+  <link rel="icon" href="../folio/mark.png" type="image/png">
+  <link rel="stylesheet" href="../folio/site.css">
+  <script src="../folio/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mast-shell">
+    <header class="mast wrap">
+      <a class="brand" href="../index.html" aria-label="dev0l home"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>dev0l<span class="brand-period">.</span></a>
+      <span class="byline"><strong>Marcus Mobark</strong><span>Mobile &amp; interaction developer</span></span>
+      <nav aria-label="Main navigation">
+        <a href="../index.html#projects">Plate Stack</a>
+        <a href="../index.html#approach">Approach</a>
+        <a href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Degree Report</a>
+        <a class="contact-nav" href="#contact">Contact</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main" tabindex="-1"><div class="wrap">
+    <p class="crumb"><a href="../index.html#projects">Plate Stack</a><span aria-hidden="true">/</span>Denim Detector</p>
+    <section class="case-hero">
+      <div>
+        <p class="overline "><span class="pulse-dot " aria-hidden="true"></span>Sensor experiment / Android</p>
+        <h1>Denim Detector<span style="color: var(--cyan);">.</span></h1>
+        <p class="case-dek">When a phone rang from someone’s pocket, I was never quite sure whether to answer. Could darkness and movement offer a clue?</p>
+        <div class="case-meta">
+          <span class="overline">Built with</span><span>Kotlin &middot; Accelerometer &middot; Light sensor</span>
+          <span class="overline">Outcome</span><span>Sensor prototype</span>
+        </div>
+        
+      </div>
+      <figure class="viewer case-viewer denim" data-viewer>
+    <div class="instrument">
+      <div class="instrument-head">
+        <span><i class="aperture" aria-hidden="true"></i>Sensor alert</span>
+        
+      </div>
+      <div class="view-stage">
+        <img class="view-image" data-image src="../folio/media/denim-sensor-alert.webp" alt="Pocket activity detected. Movement variance 100.64 and light level 2.9 lx." width="880" height="880">
+      </div>
+      
+    </div>
+    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>Course hand-in capture. The prototype identified suspected pocket activity and logged the event on the device.</span></figcaption>
+  </figure>
+    </section>
+
+    <div class="reading">
+      <aside>
+        <nav aria-label="On this project">
+          <p class="overline">On this page</p>
+          <a href="#origin">Starting point</a>
+          <a href="#decision">Development decision</a>
+          <a href="#outcome">Outcome</a>
+          <a href="#rule">Try the sensor rule</a>
+          
+          
+        </nav>
+      </aside>
+      <div class="story">
+        
+    <section class="story-section" id="origin">
+      <p class="overline ">01 / Starting point</p>
+      <h2>Two signals for an ambiguous event</h2>
+      <p>A dark room can be perfectly still. A phone can move in bright sunlight. The detector looked for both conditions at once. It kept ten accelerometer magnitude readings, calculated their variance and compared it with a threshold while monitoring the light level.</p>
+    </section>
+    <section class="story-section" id="decision">
+      <p class="overline ">02 / Development decision</p>
+      <h2>Make the decision visible</h2>
+      <p>The prototype showed the readings alongside its alert and logged events locally. One hand-in screen records a movement variance of 100.64 and a light level of 2.9 lx. I could see why the rule fired. Whether a real caller intended to dial remained an open question.</p>
+    </section>
+    <section class="story-section" id="outcome">
+      <p class="overline ">03 / Outcome</p>
+      <h2>The more interesting use was active</h2>
+      <p>I enjoyed testing the sensors, but much of the experience happened with the phone in a pocket. The design work I wanted to do involved someone holding the phone and making choices. That change of interest led to a motion-drawn canvas and, eventually, Creative Space.</p>
+    </section>
+        
+        <section class="sensor" id="rule">
+    <p class="overline" style="color: #FF8E98;">Interactive example</p>
+    <h2>Try the detector rule</h2>
+    <p>Change the two readings. The default rule flags a sample when movement variance is above 20 and light is below 3 lx. These controls simulate readings from the prototype.</p>
+    <form data-sensor hidden>
+      <div class="range-row">
+        <label for="variance">Movement variance (threshold &gt; 20)</label>
+        <output for="variance" data-variance-value>100.64</output>
+        <input type="range" id="variance" min="0" max="140" step="0.01" value="100.64">
+      </div>
+      <div class="range-row">
+        <label for="light">Ambient light (threshold &lt; 3 lx)</label>
+        <output for="light" data-light-value>2.9 lx</output>
+        <input type="range" id="light" min="0" max="12" step="0.1" value="2.9">
+      </div>
+      <div class="rule-bottom">
+        <output class="rule-result" data-result aria-live="polite">Pocket activity suspected</output>
+        <button type="reset">Restore capture</button>
+      </div>
+    </form>
+  </section>
+        
+        
+      </div>
+    </div>
+
+    <section class="related">
+      <p class="overline">Connected work</p>
+      <div class="related-grid"><a class="related-link" href="creative-space.html"><span>Follow the move from detector to canvas</span><strong>Creative Space &rarr;</strong></a></div>
+    </section>
+  </div></main>
+  <footer id="contact">
+    <div class="wrap foot-grid">
+      <div>
+        <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Hand on Hearth &middot; Contact</p>
+        <h2>Get in touch<span class="accent-stop">.</span></h2>
+        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; web developer in Sweden (PIA14, Malmö Yrkeshögskola)</p>
+      </div>
+      <div class="contact-list">
+        <a class="email" href="mailto:marcus.mobark@gmail.com">marcus.mobark@gmail.com</a>
+        <div>
+          <a href="https://github.com/dev0l" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://se.linkedin.com/in/marcus-mobark-43358386" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="../ember/privacy/index.html">Ember Privacy</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap foot-base">
+      <span>&copy; 2026 Marcus Mobark &middot; dev0l</span>
+      <a href="../index.html">dev0l.com</a>
+    </div>
+  </footer>
+</body>
+</html>
