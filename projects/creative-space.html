@@ -4,58 +4,64 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Creative Space — Marcus Mobark | dev0l</title>
-  <meta name="description" content="A drawing canvas hidden inside a gesture-driven hub.">
+  <meta name="description" content="A hub for images, sound and video. Tilt the phone to draw in Canvas.">
   <meta name="theme-color" content="#0B0E10">
   <link rel="canonical" href="https://www.dev0l.com/projects/creative-space.html">
   <meta property="og:title" content="Creative Space — Marcus Mobark | dev0l">
-  <meta property="og:description" content="A drawing canvas hidden inside a gesture-driven hub.">
+  <meta property="og:description" content="A hub for images, sound and video. Tilt the phone to draw in Canvas.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.dev0l.com/folio/media/creative-hub-spaces.webp">
   <link rel="icon" href="../folio/mark.png" type="image/png">
-  <link rel="stylesheet" href="../folio/site.css">
-  <script src="../folio/site.js" defer></script>
+  <link rel="icon" href="../folio/continuation.svg" sizes="any" type="image/svg+xml">
+  <link rel="stylesheet" href="../folio/site.css?v=586f80c5490c">
+  <noscript><style>.hub-instrument,.plate-stack,.plate-stage-hint,.ember-sim .sim-controls,.sim-stage {display:none!important}</style></noscript>
+  <script src="../folio/site.js?v=d774fb8b0685" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="mast-shell">
     <header class="mast wrap">
-      <a class="brand" href="../index.html" aria-label="dev0l home"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>dev0l<span class="brand-period">.</span></a>
+      <a class="brand" href="../index.html" aria-label="dev0l home"><img class="continuation" src="../folio/continuation.svg" width="33" height="33" alt="">dev0l<span class="brand-period">.</span></a>
       <span class="byline"><strong>Marcus Mobark</strong><span>Mobile &amp; interaction developer</span></span>
       <nav aria-label="Main navigation">
-        <a href="../index.html#projects">Plate Stack</a>
+        <a href="../index.html#plate-creative-space">Plate Stack</a>
         <a href="../index.html#approach">Approach</a>
-        <a href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Degree Report</a>
+        <a href="#reports">Reports</a>
+
         <a class="contact-nav" href="#contact">Contact</a>
       </nav>
     </header>
   </div>
   <main id="main" tabindex="-1"><div class="wrap">
-    <p class="crumb"><a href="../index.html#projects">Plate Stack</a><span aria-hidden="true">/</span>Creative Space</p>
+    <p class="crumb"><a href="../index.html#plate-creative-space">&larr; Plate Stack</a><span aria-hidden="true">/</span>Creative Space</p>
     <section class="case-hero">
       <div>
         <p class="overline "><span class="pulse-dot " aria-hidden="true"></span>Gesture design / Android</p>
         <h1>Creative Space<span style="color: var(--cyan);">.</span></h1>
-        <p class="case-dek">A phone can be a pen. Getting from a quiet screen to the first stroke became a design problem of its own.</p>
+        <p class="case-dek">A phone can be a pen. I tucked Canvas inside Image, one of four spaces in the hub. Getting to the first stroke became a design challenge of its own.</p>
         <div class="case-meta">
           <span class="overline">Built with</span><span>Kotlin &middot; Jetpack Compose &middot; Android sensors</span>
-          <span class="overline">Outcome</span><span>Working prototype &amp; degree report</span>
+          <span class="overline">Outcome</span><span>Android build · Internal testing</span>
         </div>
-        <div class="case-actions"><a class="btn cyan" href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Read Examination Report (PDF)</a></div>
+        <div class="case-actions"><a class="btn cyan" href="#drawing">Try the pen illustration</a><a class="btn ghost" href="#reports">Report · Svenska / English</a></div>
       </div>
       <figure class="viewer case-viewer" data-viewer>
     <div class="instrument">
       <div class="instrument-head">
-        <span><i class="aperture" aria-hidden="true"></i>Creative Space · Hub State</span>
-        <span class="counter" data-counter aria-hidden="true">02 / 03</span>
+        <span><i class="aperture" aria-hidden="true"></i>Creative Space · Android</span>
+        <span class="counter" data-counter aria-hidden="true">01 / 04</span>
       </div>
       <div class="view-stage">
-        <img class="view-image" data-image src="../folio/media/creative-hub-spaces.webp" alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." width="800" height="1000">
+        <a class="capture-zoom" data-zoom href="../folio/media/free-canvas-course.png" target="_blank" rel="noopener" aria-label="Full size in a new tab. An irregular black line folds back across itself on the early Free Canvas screen.">
+          <img class="view-image" data-image src="../folio/media/free-canvas-course.png" alt="An irregular black line folds back across itself on the early Free Canvas screen." width="1080" height="2400">
+          <span aria-hidden="true">Full size ↗</span>
+        </a>
       </div>
-      <div class="frame-controls" data-controls hidden role="group" aria-label="Creative Space · Hub State screen selection">
-        <button type="button" data-file="../folio/media/creative-hub-rest.webp" data-alt="One turquoise point of light sits in the middle of a dark grid." data-caption="At rest, the hub gives you one place to begin. Hold the light to discover the menu." data-width="800" data-height="1000" aria-pressed="false">At rest</button><button type="button" data-file="../folio/media/creative-hub-spaces.webp" data-alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." data-caption="A long press reveals four paths. The light shows where each one leads." data-width="800" data-height="1000" aria-pressed="true">Open hub</button><button type="button" data-file="../folio/media/creative-hub-reember.webp" data-alt="The selected Re-Ember branch glows amber and reveals the µEmbers option." data-caption="Inside Re-Ember, the paths turn amber and a second tier reveals µEmbers." data-width="800" data-height="1000" aria-pressed="false">Re-Ember</button>
+      <div class="frame-controls" data-controls hidden role="group" aria-label="Creative Space · Android screen selection">
+        <button type="button" data-file="../folio/media/free-canvas-course.png" data-alt="An irregular black line folds back across itself on the early Free Canvas screen." data-caption="A line I drew by tilting the phone in the early course build. The button here says Save. In the June build it says Keep." data-width="1080" data-height="2400" aria-pressed="true">First lines</button><button type="button" data-file="../folio/media/creative-hub-rest.webp" data-alt="One turquoise point of light sits in the middle of a dark grid." data-caption="At rest, the hub gives you one place to begin. Hold the light to discover the menu." data-width="800" data-height="1000" aria-pressed="false">At rest</button><button type="button" data-file="../folio/media/creative-hub-spaces.webp" data-alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." data-caption="A long press reveals four paths. The light shows where each one leads." data-width="800" data-height="1000" aria-pressed="false">Open hub</button><button type="button" data-file="../folio/media/creative-hub-reember.webp" data-alt="The selected Re-Ember branch glows amber and reveals the µEmbers option." data-caption="Re-Ember is a branch inside Creative Space. Its amber paths lead to µEmbers. The separate Ember app has its own case study." data-width="800" data-height="1000" aria-pressed="false">Re-Ember</button>
       </div>
     </div>
-    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>A long press reveals four paths. The light shows where each one leads.</span></figcaption>
+    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>A line I drew by tilting the phone in the early course build. The button here says Save. In the June build it says Keep.</span></figcaption>
   </figure>
     </section>
 
@@ -66,8 +72,10 @@
           <a href="#origin">Starting point</a>
           <a href="#decision">Development decision</a>
           <a href="#outcome">Outcome</a>
+          <a href="#drawing">Tilt and pause</a><a href="#journey">Choosing Canvas</a><a href="#pinch">AI and the pinch</a><a href="#reports">Reports · SV / EN</a>
           
           
+
           <a href="#source-material">Source material</a>
         </nav>
       </aside>
@@ -76,41 +84,145 @@
     <section class="story-section" id="origin">
       <p class="overline ">01 / Starting point</p>
       <h2>From noticing motion to drawing with it</h2>
-      <p>In Denim Detector, motion was something to measure. I wanted to find out what it could let someone do. In the drawing prototype, one reading establishes the starting position. Changes in the phone’s roll then move the drawing point sideways, and changes in pitch move it vertically.</p>
+      <p>Denim Detector made me curious about drawing with movement. I first imagined tracing a circle in the air and seeing that circle on the screen. I chose a smaller experiment I could build and test. Could I steer a point by tilting the phone, like guiding a ball through a wooden maze? That became Canvas. It measures changes in angle, so sliding a level phone across a table won’t trace its path.</p>
     </section>
     <section class="story-section" id="decision">
       <p class="overline ">02 / Development decision</p>
       <h2>A place and a choice are different states</h2>
-      <p>The gesture map exposed a state the menu code allowed but the screen never showed. Being inside Image and having a tool selected had been tangled together. I gave the current space and the selected option separate fields. Back could then clear the tool selection before closing the space. The same menu depth could serve Audio and Video.</p>
+      <p>Suppose I tap Canvas and then realise I want a picture I kept yesterday. How far back should I have to go? I still want Image. I drew the transitions and asked why the code treated my location and my choice as one thing. We separated the menu level, the current space and the selected option. Now a tap on the centre or Android Back can clear Canvas and leave Image open.</p>
     </section>
     <section class="story-section" id="outcome">
       <p class="overline ">03 / Outcome</p>
-      <h2>Four gestures with distinct jobs</h2>
-      <p>Hold the light to discover the spaces. Tap a node to choose a path. Pinch out to enter an armed destination. Tap the centre or use Android Back to unwind a level. The gesture map records each transition, including the return from Gallery to Canvas.</p>
+      <h2>A drawing I can come back to</h2>
+      <p>Back from the drawing surface returns me to Image. My drawing survives a visit to the menu. Keep does something different. It writes a PNG to the Image collection. In Collection I can select one image and tap the pencil to draw over it. My old strokes are now part of the background, so I can’t edit them individually. The earlier Gallery screen was retired. Collection now holds the images.</p>
     </section>
-        <section class="early-gallery story-section"><p class="overline">Course hand-in</p><h2>An earlier menu</h2><p style="margin-bottom: 1rem;">I kept screenshots of the dot, the menu tiers and the canvas alongside the Figma studies. They gave me specific transitions to discuss in Antigravity. These two screens come from the course hand-in.</p><figure class="viewer early" data-viewer>
+        <section class="story-section motion-study" id="drawing">
+    <p class="overline">Interactive illustration · No sensors</p>
+    <h2>What happens when I change my grip?</h2>
+    <p>In Canvas a change in roll moves the point sideways and a change in pitch moves it vertically. I needed a way to lift the pen while my wrist got comfortable again.</p>
+    <div class="motion-model" data-pen data-moment="tilt">
+      <div class="pen-modes" role="group" aria-label="Drawing illustration" hidden>
+        <button type="button" data-pen-mode="guide" aria-pressed="true">Guided steps</button>
+        <button type="button" data-pen-mode="try" aria-pressed="false">Try your own line</button>
+      </div>
+      <p class="try-instructions" id="try-instructions" hidden>Drag the little phone or use the arrow buttons to change its tilt. Pause, tilt it back, then resume. Watch which movements leave a line.</p>
+      <div class="pen-figure">
+      <svg viewBox="0 0 360 160" aria-hidden="true">
+        <g class="pen-axis">
+          <rect x="4" y="6" width="128" height="144" rx="14" fill="#102628" stroke="#28665d"/>
+          <path d="M12 78H124 M67 12V144" stroke="#327766" stroke-dasharray="2 4" />
+          <circle cx="67" cy="78" r="44" stroke="#1b4c42" fill="none" />
+          <path d="M19 74 14 78 19 82 M115 74 120 78 115 82 M63 21 67 16 71 21 M63 135 67 140 71 135" fill="none" stroke="#63f4da" />
+        </g>
+        <path d="M115 80H155" stroke="#718984" stroke-dasharray="2 5"/>
+        <ellipse cx="67" cy="135" rx="33" ry="3" fill="#060909"/>
+        <g class="handset" stroke="#63f4da" fill="#123131" stroke-width="1.8">
+          <rect x="44" y="33" width="46" height="90" rx="8"/>
+          <path d="M61 39h12M60 116h14" stroke-linecap="round"/>
+          <circle cx="67" cy="78" r="3" fill="#ccfff3"/>
+          <circle cx="67" cy="78" r="10" stroke-opacity=".4" fill="none"/>
+        </g>
+        <rect x="159" y="17" width="184" height="126" rx="7" fill="#faf8ef"/>
+        <g fill="none" stroke="#18262b" stroke-linecap="round" stroke-width="2.4">
+          <path class="stroke-one" pathLength="1" d="M251 80 C225 100 185 104 197 72 S249 61 276 89 Q292 108 303 92"/>
+          <path class="stroke-two" pathLength="1" d="M303 92 Q333 49 301 50 S279 99 230 117"/>
+        </g>
+        <path class="ink" d="" fill="none" stroke="#17282a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"/>
+        <circle class="tip" cx="251" cy="80" r="4.3" stroke="#143928" fill="#00e5c0"/>
+      </svg>
+        <div class="tilt-pad" aria-hidden="true"></div>
+      </div>
+      <div class="manual-pen" hidden>
+        <div class="pen-readout"><span data-tracking>Drawing</span><span data-angles>Roll 0° · Pitch 0°</span></div>
+        <div class="tilt-tools">
+          <div class="tilt-keys" role="group" aria-label="Change the simulated tilt" aria-describedby="try-instructions">
+            <button type="button" data-angle="ArrowLeft" aria-label="Tilt left">←</button>
+            <button type="button" data-angle="ArrowUp" aria-label="Tilt up">↑</button>
+            <button type="button" data-angle="ArrowDown" aria-label="Tilt down">↓</button>
+            <button type="button" data-angle="ArrowRight" aria-label="Tilt right">→</button>
+          </div>
+          <div class="ink-keys">
+            <button type="button" data-pause-pen>Pause</button>
+            <button type="button" data-clear-pen>Reset</button>
+          </div>
+        </div>
+        <p data-pen-status role="status" aria-atomic="true">A change of angle moves the point. You can lift the pen by pressing Pause.</p>
+        <p class="pen-caption">The angles are illustrative. This page uses no device sensors and saves no drawing.</p>
+      </div>
+      <div class="model-keys" data-pen-keys role="group" aria-label="Illustrated drawing stages" hidden>
+        <button type="button" data-moment="start" aria-pressed="false" data-note="The first reading sets a reference. Hold the phone steady and the point stays put.">1. Steady</button>
+        <button type="button" data-moment="tilt" aria-pressed="true" data-note="Changes in angle add points to a stroke. Try changing your grip next.">2. Tilt</button>
+        <button type="button" data-moment="pause" aria-pressed="false" data-note="Pause ends the stroke. The phone moves and the sensor updates its reference, but the pen stays put.">3. Pause &amp; regrip</button>
+        <button type="button" data-moment="resume" aria-pressed="false" data-note="Resume and tilt again. Only the new change in angle moves the pen. There’s no stray line from shifting my grip.">4. Resume</button>
+      </div>
+      <p data-pen-note aria-live="polite">A change in angle adds points to the stroke. Pausing ends that stroke while the sensor keeps its reference up to date.</p>
+    </div>
+    <p class="fine-print">This is an illustration of tilt. The First lines capture at the top shows the result on my phone.</p>
+  </section>
+  <section class="story-section june" id="journey">
+    <p class="overline">Android · June 2026</p>
+    <h2>Where had I put my drawing app?</h2>
+    <p>By June it lived inside Image, one choice away from the pictures I’d already made. Follow the choices in these screen captures.</p>
+    <figure class="viewer steps" data-viewer>
+    <div class="instrument">
+      <div class="instrument-head">
+        <span><i class="aperture" aria-hidden="true"></i>Image to Canvas</span>
+        <span class="counter" data-counter aria-hidden="true">01 / 04</span>
+      </div>
+      <div class="view-stage">
+        <a class="capture-zoom" data-zoom href="../folio/media/image-6.png" target="_blank" rel="noopener" aria-label="Full size in a new tab. Canvas, Collection and Tools branch from the central light.">
+          <img class="view-image" data-image src="../folio/media/image-6.png" alt="Canvas, Collection and Tools branch from the central light." width="1080" height="2424">
+          <span aria-hidden="true">Full size ↗</span>
+        </a>
+      </div>
+      <div class="frame-controls" data-controls hidden role="group" aria-label="Image to Canvas screen selection">
+        <button type="button" data-file="../folio/media/image-6.png" data-alt="Canvas, Collection and Tools branch from the central light." data-caption="Hold the light to discover the spaces. Tap Image. At this point spreading two fingers should do nothing." data-width="1080" data-height="2424" aria-pressed="true">Image</button><button type="button" data-file="../folio/media/image-7.png" data-alt="Only the Canvas branch remains beside the light." data-caption="Tap Canvas to choose it. Tap the centre or use Back to reconsider. Image stays open." data-width="1080" data-height="2424" aria-pressed="false">Choose</button><button type="button" data-file="../folio/media/image-11.png" data-alt="Free Canvas with a small starting mark, pause, bin and Keep controls." data-caption="Spread two fingers with Canvas selected to enter. Tilt the phone to draw. Back returns you to Image." data-width="1080" data-height="2424" aria-pressed="false">Enter</button><button type="button" data-file="../folio/media/image-12.png" data-alt="Image Collection shows thumbnails of saved pictures." data-caption="Keep writes a PNG. To draw over it, open Collection, select that picture and tap the pencil." data-width="1080" data-height="2424" aria-pressed="false">Collection</button>
+      </div>
+    </div>
+    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>Hold the light to discover the spaces. Tap Image. At this point spreading two fingers should do nothing.</span></figcaption>
+  </figure>
+  </section>
+  <section class="story-section pinch" id="pinch">
+    <p class="overline">Working with AI · 17–21 June</p>
+    <h2>The build passed. My fingers disagreed.</h2>
+    <p>I took a review from ChatGPT into Antigravity and asked the development agent to compare the code with my gesture map. I proposed a separate level called <code>SPACE</code>. We could then ask a precise question. Had I chosen a tool, or was I still looking around?</p>
+    <p>The release build finished in 16 seconds. On the phone I selected Canvas, spread two fingers and stayed exactly where I was. The screen knew what I’d chosen. The gesture handler still thought I hadn’t chosen anything.</p>
+    <div class="key-change"><span>Before</span><code>pointerInput(Unit)</code><span>After</span><code>pointerInput(hubState, selectedOption)</code></div>
+    <p>The agent traced the failure to the value captured at startup. Changing the keys tells Compose to restart the handler when the menu level or the selection changes. I tried the new build on the phone and could enter Canvas. I also found problems with multi-selection and bundles. Those needed their own tests.</p>
+    <p>Later, when I wrote the report, I used Hermes to gather the development records. Reading the exchange alongside the June source helped me separate what I’d asked for, what changed in the code and what I’d actually tried.</p>
+    <div class="pinch-links"><a class="text-link" href="https://github.com/dev0l/creative-space/blob/main/app/src/main/java/com/devol/creativespace/ui/HubPortalScreen.kt" target="_blank" rel="noopener">Inspect the gesture handler ↗</a><a class="text-link" href="#reports">Read the account &darr;</a></div>
+  </section><section class="early-gallery story-section"><p class="overline">Course hand-in</p><h2>An earlier menu</h2><p style="margin-bottom: 1rem;">I kept screenshots of the dot, the menu tiers and the canvas alongside the Figma studies. They gave me specific transitions to discuss in Antigravity. These two screens come from the course hand-in.</p><figure class="viewer early" data-viewer>
     <div class="instrument">
       <div class="instrument-head">
         <span><i class="aperture" aria-hidden="true"></i>Drawing menu</span>
         <span class="counter" data-counter aria-hidden="true">01 / 02</span>
       </div>
       <div class="view-stage">
-        <img class="view-image" data-image src="../folio/media/cs-hub-open.webp" alt="Early hub with Drawing, Sound marked Locked, and Settings." width="880" height="880">
+        <a class="capture-zoom" data-zoom href="../folio/media/cs-hub-open.webp" target="_blank" rel="noopener" aria-label="Full size in a new tab. Early hub with Drawing, Sound marked Locked, and Settings.">
+          <img class="view-image" data-image src="../folio/media/cs-hub-open.webp" alt="Early hub with Drawing, Sound marked Locked, and Settings." width="880" height="880">
+          <span aria-hidden="true">Full size ↗</span>
+        </a>
       </div>
       <div class="frame-controls" data-controls hidden role="group" aria-label="Drawing menu screen selection">
         <button type="button" data-file="../folio/media/cs-hub-open.webp" data-alt="Early hub with Drawing, Sound marked Locked, and Settings." data-caption="The first tier offered Drawing, Sound and Settings. The screen explicitly marked Sound as locked." data-width="880" data-height="880" aria-pressed="true">Open Drawing</button><button type="button" data-file="../folio/media/cs-canvas-choices.webp" data-alt="The Drawing submenu shows Free Canvas and Import Canvas marked Soon." data-caption="Opening Drawing revealed Free Canvas. Import Canvas was marked as a future option in this build." data-width="880" data-height="880" aria-pressed="false">Find Free Canvas</button>
       </div>
     </div>
     <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>The first tier offered Drawing, Sound and Settings. The screen explicitly marked Sound as locked.</span></figcaption>
-  </figure></section>
+  </figure></section><section class="report-links" id="reports" aria-labelledby="report-title">
+    <p class="overline">Creative Space · PDF</p>
+    <h2 id="report-title">Examination report</h2>
+    <div><a class="btn ghost" lang="sv" hreflang="sv" href="../reports/Creative-Space-Examensrapport-Marcus-Mobark-SV.pdf?v=82292b10ba6d" target="_blank" rel="noopener">Svenska <span aria-hidden="true">↗</span></a>
+    <a class="btn ghost" hreflang="en" href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf?v=98e38ff04a8e" target="_blank" rel="noopener">English <span aria-hidden="true">↗</span></a></div>
+  </section>
         
         
+
         <div id="source-material"><section class="sources">
-        <p class="overline">Verification &amp; Code</p>
+        <p class="overline">Further reading</p>
         <h2>Source material</h2>
         <ul>
-          <li><a class="text-link" href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Read the Creative Space examination report (PDF)</a></li>
-          <li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/GESTURE_MAP.md" target="_blank" rel="noopener">Read the gesture map</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/app/src/main/java/com/devol/creativespace/sensors/MotionMapper.kt" target="_blank" rel="noopener">Inspect the motion mapping</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/MYTHOLOGY.md" target="_blank" rel="noopener">Read the development log</a></li>
+
+          <li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/app/src/main/java/com/devol/creativespace/ui/HubPortalScreen.kt" target="_blank" rel="noopener">Inspect the gesture handler</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/app/src/main/java/com/devol/creativespace/viewmodel/MotionViewModel.kt" target="_blank" rel="noopener">Follow a stroke through the view model</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/GESTURE_MAP.md" target="_blank" rel="noopener">Read the earlier gesture map (Gallery)</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/app/src/main/java/com/devol/creativespace/sensors/MotionMapper.kt" target="_blank" rel="noopener">Inspect the motion mapping</a></li><li><a class="text-link " href="https://github.com/dev0l/creative-space/blob/main/MYTHOLOGY.md" target="_blank" rel="noopener">Read the development log</a></li>
         </ul>
       </section></div>
       </div>
@@ -126,7 +238,7 @@
       <div>
         <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Contact</p>
         <h2>Get in touch<span class="accent-stop">.</span></h2>
-        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; web developer in Sweden</p>
+        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; interaction developer in Sweden</p>
       </div>
       <div class="contact-list">
         <a class="email" href="mailto:marcus.mobark@gmail.com">marcus.mobark@gmail.com</a>

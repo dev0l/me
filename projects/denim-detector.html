@@ -12,25 +12,28 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.dev0l.com/folio/media/denim-sensor-alert.webp">
   <link rel="icon" href="../folio/mark.png" type="image/png">
-  <link rel="stylesheet" href="../folio/site.css">
-  <script src="../folio/site.js" defer></script>
+  <link rel="icon" href="../folio/continuation.svg" sizes="any" type="image/svg+xml">
+  <link rel="stylesheet" href="../folio/site.css?v=586f80c5490c">
+  <noscript><style>.hub-instrument,.plate-stack,.plate-stage-hint,.ember-sim .sim-controls,.sim-stage {display:none!important}</style></noscript>
+  <script src="../folio/site.js?v=d774fb8b0685" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="mast-shell">
     <header class="mast wrap">
-      <a class="brand" href="../index.html" aria-label="dev0l home"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>dev0l<span class="brand-period">.</span></a>
+      <a class="brand" href="../index.html" aria-label="dev0l home"><img class="continuation" src="../folio/continuation.svg" width="33" height="33" alt="">dev0l<span class="brand-period">.</span></a>
       <span class="byline"><strong>Marcus Mobark</strong><span>Mobile &amp; interaction developer</span></span>
       <nav aria-label="Main navigation">
-        <a href="../index.html#projects">Plate Stack</a>
+        <a href="../index.html#plate-denim-detector">Plate Stack</a>
         <a href="../index.html#approach">Approach</a>
-        <a href="../reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Degree Report</a>
+        <a href="../projects/creative-space.html#reports">Reports</a>
+
         <a class="contact-nav" href="#contact">Contact</a>
       </nav>
     </header>
   </div>
   <main id="main" tabindex="-1"><div class="wrap">
-    <p class="crumb"><a href="../index.html#projects">Plate Stack</a><span aria-hidden="true">/</span>Denim Detector</p>
+    <p class="crumb"><a href="../index.html#plate-denim-detector">&larr; Plate Stack</a><span aria-hidden="true">/</span>Denim Detector</p>
     <section class="case-hero">
       <div>
         <p class="overline "><span class="pulse-dot " aria-hidden="true"></span>Sensor experiment / Android</p>
@@ -38,22 +41,27 @@
         <p class="case-dek">When a phone rang from someone’s pocket, I was never quite sure whether to answer. Could darkness and movement offer a clue?</p>
         <div class="case-meta">
           <span class="overline">Built with</span><span>Kotlin &middot; Accelerometer &middot; Light sensor</span>
-          <span class="overline">Outcome</span><span>Sensor prototype</span>
+          <span class="overline">Outcome</span><span>Android prototype · tested on a phone</span>
         </div>
-        
+        <div class="case-actions"><a class="btn cyan" href="#rule">Try the pocket detector</a></div>
       </div>
       <figure class="viewer case-viewer denim" data-viewer>
     <div class="instrument">
       <div class="instrument-head">
-        <span><i class="aperture" aria-hidden="true"></i>Sensor alert</span>
-        
+        <span><i class="aperture" aria-hidden="true"></i>Denim · Android</span>
+        <span class="counter" data-counter aria-hidden="true">01 / 06</span>
       </div>
       <div class="view-stage">
-        <img class="view-image" data-image src="../folio/media/denim-sensor-alert.webp" alt="Pocket activity detected. Movement variance 100.64 and light level 2.9 lx." width="880" height="880">
+        <a class="capture-zoom" data-zoom href="../folio/media/denim-sensor-alert.webp" target="_blank" rel="noopener" aria-label="Full size in a new tab. Pocket activity detected. Movement variance 100.64 and light level 2.9 lx.">
+          <img class="view-image" data-image src="../folio/media/denim-sensor-alert.webp" alt="Pocket activity detected. Movement variance 100.64 and light level 2.9 lx." width="880" height="880">
+          <span aria-hidden="true">Full size ↗</span>
+        </a>
       </div>
-      
+      <div class="frame-controls" data-controls hidden role="group" aria-label="Denim · Android screen selection">
+        <button type="button" data-file="../folio/media/denim-sensor-alert.webp" data-alt="Pocket activity detected. Movement variance 100.64 and light level 2.9 lx." data-caption="Course hand-in · The red screen let me see why the rule fired. Try these same readings below." data-width="880" data-height="880" aria-pressed="true">Thresholds</button><button type="button" data-file="../folio/media/denim-clear.png" data-alt="Monitoring sensors with a clear status, movement variance 0.07 and ambient light 7.2 lx." data-caption="14 Dec · On my phone the detector is running. It’s light and the readings barely vary." data-width="1080" data-height="2424" aria-pressed="false">Clear</button><button type="button" data-file="../folio/media/denim-neutral.png" data-alt="A neutral event with movement variance 26.14, light 0.6 lx and the message Possible accidental call detected." data-caption="14 Dec · The first event in this test used the neutral list. The history shows the readings alongside the message." data-width="1080" data-height="2424" aria-pressed="false">Neutral</button><button type="button" data-file="../folio/media/denim-settings.png" data-alt="Humor Mode is on with movement sensitivity 20.0 and light sensitivity 3.0 lux." data-caption="14 Dec · I turned on humour. The thresholds stayed at 20 and 3 lx." data-width="1080" data-height="2424" aria-pressed="false">Settings</button><button type="button" data-file="../folio/media/denim-friction.png" data-alt="The event history now shows the pocket friction joke above the earlier neutral event." data-caption="14 Dec · The same rule, a different voice. The earlier neutral event is still there for comparison." data-width="1080" data-height="2424" aria-pressed="false">Friction</button><button type="button" data-file="../folio/media/denim-lint.png" data-alt="The newest event reads Who are you calling? The lint? Two earlier events repeat the pocket friction message." data-caption="14 Dec · Two pocket friction messages in a row, then the lint. Random selection really can repeat itself." data-width="1080" data-height="2424" aria-pressed="false">The lint</button>
+      </div>
     </div>
-    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>Course hand-in capture. The prototype identified suspected pocket activity and logged the event on the device.</span></figcaption>
+    <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>Course hand-in · The red screen let me see why the rule fired. Try these same readings below.</span></figcaption>
   </figure>
     </section>
 
@@ -64,8 +72,10 @@
           <a href="#origin">Starting point</a>
           <a href="#decision">Development decision</a>
           <a href="#outcome">Outcome</a>
-          <a href="#rule">Try the sensor rule</a>
           
+          <a href="#intent">Who decides to send?</a><a href="#rule">Sensor rule and alerts</a>
+          
+
           
         </nav>
       </aside>
@@ -78,19 +88,25 @@
     </section>
     <section class="story-section" id="decision">
       <p class="overline ">02 / Development decision</p>
-      <h2>Make the decision visible</h2>
-      <p>The prototype showed the readings alongside its alert and logged events locally. One hand-in screen records a movement variance of 100.64 and a light level of 2.9 lx. I could see why the rule fired. Whether a real caller intended to dial remained an open question.</p>
+      <h2>The red screen was for me</h2>
+      <p>I put the readings next to the warning so I could see when the thresholds were crossed. I kept the red because it gave the alert a character of its own. In the background service, the first signal starts a three-second wait. If the detector still suspects pocket activity at the second check, it picks a message, records the event and posts a notification.</p>
     </section>
     <section class="story-section" id="outcome">
       <p class="overline ">03 / Outcome</p>
-      <h2>The more interesting use was active</h2>
+      <h2>What if the phone were a pen?</h2>
       <p>I enjoyed testing the sensors, but much of the experience happened with the phone in a pocket. The design work I wanted to do involved someone holding the phone and making choices. That change of interest led to a motion-drawn canvas and, eventually, Creative Space.</p>
     </section>
         
-        <section class="sensor" id="rule">
-    <p class="overline" style="color: #FF8E98;">Interactive example</p>
+        <section class="story-section" id="intent">
+    <p class="overline">Android · A question of intent</p>
+    <h2>Who gets to speak for my pocket?</h2>
+    <p>On 14 December I ran the app on my phone. I triggered a neutral alert, turned on humour and tried again. The same joke about pocket friction came up twice before my jeans asked who I was calling.</p>
+    <p>My idea was to offer a message that the person could decide to send. The prototype stops at a notification and a local history entry. It can tell me the phone was moving in the dark. It can’t tell me whether I meant to call.</p>
+    <a class="text-link" href="#rule">Try the readings &darr;</a>
+  </section><section class="sensor" id="rule">
+    <p class="overline" style="color: #FF8E98;">Simulated readings · Source messages</p>
     <h2>Try the detector rule</h2>
-    <p>Change the two readings. The default rule flags a sample when movement variance is above 20 and light is below 3 lx. These controls simulate readings from the prototype.</p>
+    <p>Move the sliders. Movement variance must be above 20 and light below 3 lx. This illustration tests one sample immediately. The Android service waits three seconds and checks again.</p>
     <form data-sensor hidden>
       <div class="range-row">
         <label for="variance">Movement variance (threshold &gt; 20)</label>
@@ -102,13 +118,27 @@
         <output for="light" data-light-value>2.9 lx</output>
         <input type="range" id="light" min="0" max="12" step="0.1" value="2.9">
       </div>
+      <div class="alert-examples">
+        <div class="denim-title"><h3>What would my jeans say?</h3><span data-draw-count role="status"></span></div>
+        <p>Choose a tone. Shake picks a random message while the rule is met. Next lets you read them in order. The buttons use the original wording and leave your sliders alone.</p>
+        <div class="model-keys" role="group" aria-label="Message examples">
+          <button type="button" data-tone="humour" aria-pressed="true">Playful</button>
+          <button type="button" data-tone="neutral" aria-pressed="false">Serious</button>
+          <button type="button" data-shake>Shake</button>
+          <button type="button" data-next-message>Next message &rarr;</button>
+        </div>
+        <div data-message-list><span data-line="neutral" hidden>Possible accidental call detected.</span><span data-line="neutral" hidden>Pocket activity suspected. Verifying human intent.</span><span data-line="neutral" hidden>High movement variance detected.</span><span data-line="humour" hidden>Pocket friction may have initiated this call… Human intent is being verified.</span><span data-line="humour" hidden>Your jeans are acting up again.</span><span data-line="humour" hidden>Who are you calling? The lint?</span><span data-line="humour" hidden>We suspect a pocket dial. Unless you type with your thigh.</span></div>
+        <p class="denim-quote" data-message role="status" aria-atomic="true"></p>
+      </div>
       <div class="rule-bottom">
         <output class="rule-result" data-result aria-live="polite">Pocket activity suspected</output>
         <button type="reset">Restore capture</button>
       </div>
     </form>
+    <noscript><p>At 100.64 and 2.9 lx the rule fires. One of the possible alerts reads “Who are you calling? The lint?”</p></noscript>
   </section>
         
+
         
       </div>
     </div>
@@ -123,7 +153,7 @@
       <div>
         <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Contact</p>
         <h2>Get in touch<span class="accent-stop">.</span></h2>
-        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; web developer in Sweden</p>
+        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; interaction developer in Sweden</p>
       </div>
       <div class="contact-list">
         <a class="email" href="mailto:marcus.mobark@gmail.com">marcus.mobark@gmail.com</a>

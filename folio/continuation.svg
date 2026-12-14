@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <title>dev0l · Continuation</title>
+  <defs>
+    <linearGradient id="ground" x1="7" y1="2" x2="53" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b2921"/><stop offset="1" stop-color="#0b1010"/>
+    </linearGradient>
+    <linearGradient id="loop" x1="9" y1="46" x2="51" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#68ad43"/><stop offset=".32" stop-color="#c5fc77"/>
+      <stop offset=".67" stop-color="#adf567"/><stop offset="1" stop-color="#82cb52"/>
+    </linearGradient>
+    <linearGradient id="rise" x1="19" y1="44" x2="46" y2="23" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a0e35e"/><stop offset=".54" stop-color="#e6ffae"/><stop offset="1" stop-color="#b2f36a"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#c4ff61" stop-opacity=".42"/><stop offset="1" stop-color="#c4ff61" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#ground)" stroke="#547140" stroke-width="1.5"/>
+  <circle cx="51" cy="14" r="13" fill="url(#light)"/>
+  <path d="M5.5 49.5C8 36 11 26 17 21C24 14 30 18 35 26L39 33C42 38 44 39 46 37C49 35 49 30 49 25L54 25C54 33 53 39 49 41C44 45 39 42 35 36L31 29C27 22 24 21 20 24C15 28 11 39 7 50Q6 51 5.5 49.5Z" fill="url(#loop)"/>
+  <path d="M18 23.3C10 31 10 45.4 19.5 45.4C30.4 45.4 37.8 25.2 51.5 25.2" stroke="url(#rise)" stroke-width="4.7" stroke-linecap="round"/>
+  <path d="M26.9 42.2C32.5 37.5 37.7 29.8 44 27" stroke="#111a12" stroke-width="8.2"/>
+  <path d="M19.5 45.4C30.4 45.4 37.8 25.2 51.5 25.2" stroke="url(#rise)" stroke-width="4.7" stroke-linecap="round"/>
+  <circle cx="51" cy="14" r="4.3" fill="#c6ff6f"/>
+</svg>

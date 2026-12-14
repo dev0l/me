@@ -12,19 +12,22 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.dev0l.com/folio/media/creative-hub-spaces.webp">
   <link rel="icon" href="folio/mark.png" type="image/png">
-  <link rel="stylesheet" href="folio/site.css">
-  <script src="folio/site.js" defer></script>
+  <link rel="icon" href="folio/continuation.svg" sizes="any" type="image/svg+xml">
+  <link rel="stylesheet" href="folio/site.css?v=586f80c5490c">
+  <noscript><style>.hub-instrument,.plate-stack,.plate-stage-hint,.ember-sim .sim-controls,.sim-stage {display:none!important}</style></noscript>
+  <script src="folio/site.js?v=d774fb8b0685" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="mast-shell">
     <header class="mast wrap">
-      <a class="brand" href="index.html" aria-label="dev0l home"><i class="mark" aria-hidden="true"><b></b><b></b><b></b></i>dev0l<span class="brand-period">.</span></a>
+      <a class="brand" href="index.html" aria-label="dev0l home"><img class="continuation" src="folio/continuation.svg" width="33" height="33" alt="">dev0l<span class="brand-period">.</span></a>
       <span class="byline"><strong>Marcus Mobark</strong><span>Mobile &amp; interaction developer</span></span>
       <nav aria-label="Main navigation">
-        <a href="index.html#projects">Plate Stack</a>
-        <a href="index.html#approach">Approach</a>
-        <a href="reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Degree Report</a>
+        <a href="#projects">Plate Stack</a>
+        <a href="#approach">Approach</a>
+        <a href="#reports">Reports</a>
+
         <a class="contact-nav" href="#contact">Contact</a>
       </nav>
     </header>
@@ -32,21 +35,24 @@
   <main id="main" tabindex="-1"><div class="wrap">
     <section class="hero" aria-labelledby="featured-title">
       <div class="hero-copy">
-        <p class="overline"><span class="pulse-dot" aria-hidden="true"></span>Interaction &amp; Mobile Engineering &middot; 2019&ndash;2026</p>
+        <p class="overline"><span class="pulse-dot" aria-hidden="true"></span>Mobile &amp; web &middot; 2019&ndash;2026</p>
         <h1 id="featured-title">Motion, <em>Circuits</em> &amp; <span class="ember-word">Plates</span>.</h1>
-        <p class="hero-dek">I design and build tactile mobile instruments where movement, state, and continuity stay visible. Explore the live <strong>Creative Space Hub</strong> here, or slide through the <strong>Ember Mechanical Plate Stack</strong> below.</p>
+        <p class="hero-dek">I build mobile apps and design how they feel in the hand. Sometimes a phone is a pen. Sometimes it’s a place to leave a thought and find it again.</p>
         <div class="hero-actions">
-          <a class="btn cyan" href="#projects">Explore Plate Stack</a>
-          <a class="btn ghost" href="reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Read Creative Space Report (PDF)</a>
+          <a class="btn cyan" href="#projects">Explore projects</a>
+          <a class="btn ghost" href="#questions">Follow a question &darr;</a>
+
         </div>
         <div class="dual-legend">
           <div class="legend-chip cyan">
-            <strong><span class="pulse-dot" aria-hidden="true"></span>Hub State Menu</strong>
-            <span>Hold or tap the orb to energize paths, click a node to arm, spread to commit.</span>
+            <strong><span class="pulse-dot" aria-hidden="true"></span>Creative Space · Hub</strong>
+            <span>Choose a project to preview it. Choose it again to open its plate.</span>
+
           </div>
           <div class="legend-chip amber">
-            <strong><span class="pulse-dot amber" aria-hidden="true"></span>Mechanical Plates</strong>
-            <span>Open any project plate below while held rails keep your stack order visible.</span>
+            <strong><span class="pulse-dot amber" aria-hidden="true"></span>Ember · Plates</strong>
+            <span>Choose a project below. The others keep their place in the stack.</span>
+
           </div>
         </div>
       </div>
@@ -54,12 +60,13 @@
     <div class="hub-topbar">
       <span class="hub-status-wrap">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span>Hub State</span>
-        <span class="state-pill" data-hub-state>SPACES</span>
+        <span class="hub-indicator">Hub</span>
+        <span class="state-pill" data-hub-state>Explore</span>
       </span>
-      <div class="mode-tabs" role="group" aria-label="Hub view mode">
+        <button type="button" class="hub-motion" data-motion-toggle hidden aria-label="Pause hub motion"><span aria-hidden="true"></span><span data-motion-label>Pause</span></button>
+        <div class="mode-tabs" role="group" aria-label="Hub view mode">
         <button type="button" data-hub-mode="live" aria-pressed="true">Live Hub</button>
-        <button type="button" data-hub-mode="captures" aria-pressed="false">App Captures</button>
+        <button type="button" data-hub-mode="captures" aria-pressed="false">App screens</button>
       </div>
     </div>
 
@@ -78,7 +85,7 @@
             <path class="electron-pulse lime" data-electron="original-portfolio" d="M240 192 L240 264 L240 338" />
         </svg>
 
-        <button type="button" class="hub-orb-btn" data-hub-orb aria-label="Creative Space hub orb: hold or click to discover, click to unwind">
+        <button type="button" class="hub-orb-btn" data-hub-orb aria-label="Hide projects">
           <span class="orb-ring" aria-hidden="true"></span>
           <span class="orb-ring r2" aria-hidden="true"></span>
           <span class="orb-core" aria-hidden="true"></span>
@@ -92,7 +99,7 @@
       data-slug="creative-space"
       data-name="Creative Space"
       data-accent="cyan"
-      data-line="A drawing canvas hidden inside a gesture-driven hub."
+      data-line="A hub for images, sound and video. Tilt the phone to draw in Canvas."
       data-href="projects/creative-space.html"
       aria-pressed="false">
       <span class="n-dot" aria-hidden="true"></span>Creative Space
@@ -146,18 +153,20 @@
       <span class="n-dot" aria-hidden="true"></span>2019 Archive
     </button>
 
-        <div class="hub-idle-hint">Hold or click light to discover projects</div>
+        <div class="hub-idle-hint" aria-hidden="true">Tap or hold the light to begin</div>
       </div>
 
       <div class="hub-hud">
-        <div class="hub-hud-copy">
-          <strong data-hub-title>Electrons energized · Choose a node</strong>
-          <span data-hub-sub>Select any glowing branch to arm it, or tap the centre orb to unwind.</span>
+        <div class="hub-hud-copy" role="status" aria-atomic="true">
+          <strong data-hub-title>Choose a project</strong>
+          <span data-hub-sub>Select a name to preview it. The centre light takes you back one step.</span>
+
         </div>
         <div class="hub-hud-actions">
-          <button type="button" class="hud-btn subtle" data-hub-unwind>Unwind → Idle</button>
-          <button type="button" class="hud-btn" data-hub-commit hidden>Spread · Open Plate</button>
-          <a class="hud-btn subtle" data-hub-case href="projects/creative-space.html" hidden>Case Study →</a>
+          <button type="button" class="hud-btn" data-hub-commit hidden>Open plate</button>
+          <a class="hud-btn subtle" data-hub-case href="projects/creative-space.html" hidden>Case study →</a>
+          <button type="button" class="hud-btn subtle" data-hub-unwind>Hide projects</button>
+
         </div>
       </div>
     </div>
@@ -170,10 +179,13 @@
         <span class="counter" data-counter aria-hidden="true">02 / 03</span>
       </div>
       <div class="view-stage">
-        <img class="view-image" data-image src="folio/media/creative-hub-spaces.webp" alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." width="800" height="1000">
+        <a class="capture-zoom" data-zoom href="folio/media/creative-hub-spaces.webp" target="_blank" rel="noopener" aria-label="Full size in a new tab. Four lit paths connect a central point to Image, Audio, Video and Re-Ember.">
+          <img class="view-image" data-image src="folio/media/creative-hub-spaces.webp" alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." width="800" height="1000">
+          <span aria-hidden="true">Full size ↗</span>
+        </a>
       </div>
       <div class="frame-controls" data-controls hidden role="group" aria-label="Creative Space · Android Captures screen selection">
-        <button type="button" data-file="folio/media/creative-hub-rest.webp" data-alt="One turquoise point of light sits in the middle of a dark grid." data-caption="At rest, the hub gives you one place to begin. Hold the light to discover the menu." data-width="800" data-height="1000" aria-pressed="false">At rest</button><button type="button" data-file="folio/media/creative-hub-spaces.webp" data-alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." data-caption="A long press reveals four paths. The light shows where each one leads." data-width="800" data-height="1000" aria-pressed="true">Open hub</button><button type="button" data-file="folio/media/creative-hub-reember.webp" data-alt="The selected Re-Ember branch glows amber and reveals the µEmbers option." data-caption="Inside Re-Ember, the paths turn amber and a second tier reveals µEmbers." data-width="800" data-height="1000" aria-pressed="false">Re-Ember</button>
+        <button type="button" data-file="folio/media/creative-hub-rest.webp" data-alt="One turquoise point of light sits in the middle of a dark grid." data-caption="At rest, the hub gives you one place to begin. Hold the light to discover the menu." data-width="800" data-height="1000" aria-pressed="false">At rest</button><button type="button" data-file="folio/media/creative-hub-spaces.webp" data-alt="Four lit paths connect a central point to Image, Audio, Video and Re-Ember." data-caption="A long press reveals four paths. The light shows where each one leads." data-width="800" data-height="1000" aria-pressed="true">Open hub</button><button type="button" data-file="folio/media/creative-hub-reember.webp" data-alt="The selected Re-Ember branch glows amber and reveals the µEmbers option." data-caption="Re-Ember is a branch inside Creative Space. Its amber paths lead to µEmbers. The separate Ember app has its own case study." data-width="800" data-height="1000" aria-pressed="false">Re-Ember</button>
       </div>
     </div>
     <figcaption><span class="capture-label">App capture</span><span aria-live="polite" aria-atomic="true" data-caption-text>A long press reveals four paths. The light shows where each one leads.</span></figcaption>
@@ -183,38 +195,44 @@
     </section>
 
     <div class="horizon-labels" aria-hidden="true">
-      <span>&uarr; INTERACTIVE HUB TERRITORY</span>
-      <span class="center-seam">HORIZON SEAM &middot; CONTINUITY</span>
-      <span>MECHANICAL PLATE STACK &darr;</span>
+      <span>&uarr; CREATIVE SPACE</span>
+      <span class="center-seam">THE SAME FIVE PROJECTS</span>
+      <span>EMBER &darr;</span>
+
     </div>
     <div class="horizon-divider" aria-hidden="true"></div>
 
     <section id="projects" class="work-section" aria-labelledby="work-title">
       <div class="section-heading">
         <div>
-          <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Ember Plate Navigation &middot; 5 Projects</p>
+          <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Plate Stack &middot; 5 projects</p>
           <h2 id="work-title">Selected work.</h2>
         </div>
-        <span class="plate-stage-hint">Active plate: <strong data-active-plate-label>01 &middot; Creative Space</strong></span>
+        <span class="plate-stage-hint">Viewing <strong data-active-plate-label>01 &middot; Creative Space</strong></span>
       </div>
-
+      <div class="legend-chip amber mobile-plates">
+        <strong><span class="pulse-dot amber" aria-hidden="true"></span>Ember · Plates</strong>
+        <span>Open a project here. When you come back from its case study, the same plate will be waiting.</span>
+      </div>
+      <noscript><ul><li><a class="text-link" href="projects/creative-space.html">Creative Space</a> · A hub for images, sound and video. Tilt the phone to draw in Canvas.</li><li><a class="text-link" href="projects/ember.html">Ember</a> · A place to catch a thought and return to the question inside it.</li><li><a class="text-link" href="projects/denim-detector.html">Denim Detector</a> · An accidental call prompted a pocket-sized sensor experiment.</li><li><a class="text-link" href="projects/trapp.html">Trapp for iOS</a> · Pasted transcripts become editable study programs on the device.</li><li><a class="text-link" href="projects/original-portfolio.html">The original portfolio</a> · The 2019 site explored how far Sass and a small script could go.</li></ul></noscript>
       <div class="plate-stack" data-plate-stack>
-        <article class="mech-plate" data-plate data-slug="creative-space" data-index="01" data-name="Creative Space" data-accent="cyan" data-open="true">
-      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="true">
+        <article class="mech-plate" id="plate-creative-space" data-plate data-slug="creative-space" data-index="01" data-name="Creative Space" data-accent="cyan" data-open="true">
+      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="true" aria-controls="panel-creative-space">
+
         <span class="plate-idx"><span class="rail-dot" aria-hidden="true"></span>01</span>
         <span class="thumb thumb-hub" aria-hidden="true"><img src="folio/media/cs-logo.png" alt=""></span>
         <span class="rail-title">
           <strong>Creative Space</strong>
-          <span>A drawing canvas hidden inside a gesture-driven hub.</span>
+          <span>A hub for images, sound and video. Tilt the phone to draw in Canvas.</span>
         </span>
         <span class="rail-meta">
           <b>Android</b>
-          Working prototype &amp; degree report
+          Android build · Internal testing
         </span>
-        <span class="plate-status-badge" data-plate-badge>OPEN</span>
+        <span class="plate-status-badge" data-plate-badge aria-hidden="true">OPEN</span>
       </button>
 
-      <div class="plate-drawer">
+      <div class="plate-drawer" id="panel-creative-space" aria-hidden="false">
         <div class="plate-drawer-inner">
           <div class="sub-plate-bar">
             <div class="stack-pills"><span>Kotlin</span><span>Jetpack Compose</span><span>Android sensors</span></div>
@@ -225,21 +243,22 @@
               <img src="folio/media/creative-hub-spaces.webp" alt="The open Creative Space hub">
             </div>
             <div class="plate-copy">
-              <p class="plate-dek">A phone can be a pen. Getting from a quiet screen to the first stroke became a design problem of its own.</p>
+              <p class="plate-dek">A phone can be a pen. I tucked Canvas inside Image, one of four spaces in the hub. Getting to the first stroke became a design challenge of its own.</p>
               <ul class="plate-bullets">
-                <li>Four gesture verbs: Discover, Unwind, Commit, Navigate</li><li>Decoupled hubState, currentSpace &amp; selectedOption</li><li>Rotation-vector tilt drawing with pause &amp; Keep return loop</li>
+                <li>In Canvas, tilt the phone to draw. Pause to change your grip.</li><li>The menu remembers Image when you clear a tool selection</li><li>Keep a drawing and use it as the background for another</li>
               </ul>
               <div class="plate-actions">
-                <a class="btn cyan" href="projects/creative-space.html">Open Case Study &rarr;</a>
-         <a class="btn ghost" href="reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf" target="_blank" rel="noopener">Examination Report (PDF)</a>
+                <a class="btn cyan" href="projects/creative-space.html" aria-label="Open case study for Creative Space">Open Case Study &rarr;</a>
+        <a class="btn ghost" href="#reports">Report · Svenska / English</a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </article>
-<article class="mech-plate" data-plate data-slug="ember" data-index="02" data-name="Ember" data-accent="amber" data-open="false">
-      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false">
+<article class="mech-plate" id="plate-ember" data-plate data-slug="ember" data-index="02" data-name="Ember" data-accent="amber" data-open="false">
+      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false" aria-controls="panel-ember">
+
         <span class="plate-idx"><span class="rail-dot" aria-hidden="true"></span>02</span>
         <span class="thumb thumb-ember" aria-hidden="true"><img src="folio/media/ember-logo.png" alt=""></span>
         <span class="rail-title">
@@ -248,12 +267,12 @@
         </span>
         <span class="rail-meta">
           <b>React Native</b>
-          Android release &amp; plate tested
+          Android build · internal testing, Nov 2026
         </span>
-        <span class="plate-status-badge" data-plate-badge>HELD</span>
+        <span class="plate-status-badge" data-plate-badge aria-hidden="true">HELD</span>
       </button>
 
-      <div class="plate-drawer">
+      <div class="plate-drawer" id="panel-ember" aria-hidden="true" inert>
         <div class="plate-drawer-inner">
           <div class="sub-plate-bar">
             <div class="stack-pills"><span>React Native</span><span>Expo</span><span>Reanimated</span><span>SQLite</span></div>
@@ -266,19 +285,20 @@
             <div class="plate-copy">
               <p class="plate-dek">Sometimes a thought is worth saving before I know what to do with it. Ember lets me capture a Spark, carry it into an Ember and develop an inquiry.</p>
               <ul class="plate-bullets">
-                <li>Quick Capture catches a Spark without leaving the horizon seam</li><li>Mechanical sliding plates preserve stack order across territories</li><li>100% on-device SQLite storage with deterministic Inquiry engine</li>
+                <li>Catch a thought before deciding how to develop it</li><li>Sliding plates keep the collection in view while an Ember is open</li><li>Inquiry turns a thought into questions about what a design must support</li>
               </ul>
               <div class="plate-actions">
-                <a class="btn amber" href="projects/ember.html">Open Case Study &rarr;</a>
-         <a class="btn ghost" href="ember/privacy/index.html">Privacy Policy</a>
+                <a class="btn amber" href="projects/ember.html" aria-label="Open case study for Ember">Open Case Study &rarr;</a>
+        <a class="btn ghost" href="projects/ember.html#studies">Try the web studies</a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </article>
-<article class="mech-plate" data-plate data-slug="denim-detector" data-index="03" data-name="Denim Detector" data-accent="crimson" data-open="false">
-      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false">
+<article class="mech-plate" id="plate-denim-detector" data-plate data-slug="denim-detector" data-index="03" data-name="Denim Detector" data-accent="crimson" data-open="false">
+      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false" aria-controls="panel-denim-detector">
+
         <span class="plate-idx"><span class="rail-dot" aria-hidden="true"></span>03</span>
         <span class="thumb thumb-denim" aria-hidden="true"><img src="folio/media/denim-sensor-alert.webp" alt=""></span>
         <span class="rail-title">
@@ -287,12 +307,12 @@
         </span>
         <span class="rail-meta">
           <b>Android</b>
-          Sensor prototype
+          Android prototype · tested on a phone
         </span>
-        <span class="plate-status-badge" data-plate-badge>HELD</span>
+        <span class="plate-status-badge" data-plate-badge aria-hidden="true">HELD</span>
       </button>
 
-      <div class="plate-drawer">
+      <div class="plate-drawer" id="panel-denim-detector" aria-hidden="true" inert>
         <div class="plate-drawer-inner">
           <div class="sub-plate-bar">
             <div class="stack-pills"><span>Kotlin</span><span>Accelerometer</span><span>Light sensor</span></div>
@@ -305,18 +325,19 @@
             <div class="plate-copy">
               <p class="plate-dek">When a phone rang from someone’s pocket, I was never quite sure whether to answer. Could darkness and movement offer a clue?</p>
               <ul class="plate-bullets">
-                <li>Dual-signal rule: movement variance &gt; 20 &amp; ambient light &lt; 3 lx</li><li>Transparent on-device readout showing live variance &amp; lux</li><li>Sparked the question that led directly to Motion Canvas &amp; Creative Space</li>
+                <li>The rule needs both movement variance above 20 and light below 3 lx</li><li>The app rechecks the readings before logging an event</li><li>What if the same hand could use movement to draw?</li>
               </ul>
               <div class="plate-actions">
-                <a class="btn cyan" href="projects/denim-detector.html">Open Case Study &rarr;</a>
+                <a class="btn cyan" href="projects/denim-detector.html" aria-label="Open case study for Denim Detector">Open Case Study &rarr;</a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </article>
-<article class="mech-plate" data-plate data-slug="trapp" data-index="04" data-name="Trapp for iOS" data-accent="ice" data-open="false">
-      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false">
+<article class="mech-plate" id="plate-trapp" data-plate data-slug="trapp" data-index="04" data-name="Trapp for iOS" data-accent="ice" data-open="false">
+      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false" aria-controls="panel-trapp">
+
         <span class="plate-idx"><span class="rail-dot" aria-hidden="true"></span>04</span>
         <span class="thumb thumb-trapp" aria-hidden="true"><img src="folio/media/trapp-program.webp" alt=""></span>
         <span class="rail-title">
@@ -327,10 +348,10 @@
           <b>iPhone &amp; iPad</b>
           Published on the App Store
         </span>
-        <span class="plate-status-badge" data-plate-badge>HELD</span>
+        <span class="plate-status-badge" data-plate-badge aria-hidden="true">HELD</span>
       </button>
 
-      <div class="plate-drawer">
+      <div class="plate-drawer" id="panel-trapp" aria-hidden="true" inert>
         <div class="plate-drawer-inner">
           <div class="sub-plate-bar">
             <div class="stack-pills"><span>SwiftUI</span><span>Natural Language</span><span>iOS</span></div>
@@ -343,10 +364,10 @@
             <div class="plate-copy">
               <p class="plate-dek">A lecture transcript preserves the words. Trapp gives someone a way to work with them by turning the text into key points, study tasks and questions.</p>
               <ul class="plate-bullets">
-                <li>Apple Natural Language framework extracts sentences &amp; keywords locally</li><li>Ranks up to 7 key points then restores the speaker’s original order</li><li>Shipped on the App Store with zero account requirement</li>
+                <li>Apple Natural Language framework extracts sentences &amp; keywords locally</li><li>Ranks up to 7 key points then restores the speaker’s original order</li><li>Published for iPhone and iPad without requiring an account</li>
               </ul>
               <div class="plate-actions">
-                <a class="btn cyan" href="projects/trapp.html">Open Case Study &rarr;</a>
+                <a class="btn cyan" href="projects/trapp.html" aria-label="Open case study for Trapp for iOS">Open Case Study &rarr;</a>
          <a class="btn ghost" href="https://apps.apple.com/se/app/trapp-transcrtipt-program/id6759248619" target="_blank" rel="noopener">App Store</a>
               </div>
             </div>
@@ -354,8 +375,9 @@
         </div>
       </div>
     </article>
-<article class="mech-plate" data-plate data-slug="original-portfolio" data-index="05" data-name="The original portfolio" data-accent="lime" data-open="false">
-      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false">
+<article class="mech-plate" id="plate-original-portfolio" data-plate data-slug="original-portfolio" data-index="05" data-name="The original portfolio" data-accent="lime" data-open="false">
+      <button type="button" class="plate-rail" data-plate-toggle aria-expanded="false" aria-controls="panel-original-portfolio">
+
         <span class="plate-idx"><span class="rail-dot" aria-hidden="true"></span>05</span>
         <span class="thumb thumb-archive" aria-hidden="true"><img src="folio/media/portfolio-2019-background.webp" alt=""></span>
         <span class="rail-title">
@@ -366,10 +388,10 @@
           <b>Web</b>
           2019 portfolio
         </span>
-        <span class="plate-status-badge" data-plate-badge>HELD</span>
+        <span class="plate-status-badge" data-plate-badge aria-hidden="true">HELD</span>
       </button>
 
-      <div class="plate-drawer">
+      <div class="plate-drawer" id="panel-original-portfolio" aria-hidden="true" inert>
         <div class="plate-drawer-inner">
           <div class="sub-plate-bar">
             <div class="stack-pills"><span>HTML</span><span>Sass</span><span>JavaScript</span></div>
@@ -382,10 +404,10 @@
             <div class="plate-copy">
               <p class="plate-dek">The first dev0l.com introduced me through a typewritten heading, a split menu and six project links. A single lime line ran across the home page.</p>
               <ul class="plate-bullets">
-                <li>CSS-driven sliding panels &amp; typewritten heading with minimal JS</li><li>Signature lime fold line on deep charcoal heritage palette</li><li>Evolved into this interactive decision-led showcase</li>
+                <li>A small script opened the menu and CSS moved the panels</li><li>The original lime line still colours the dot in the dev0l mark</li><li>Today the menu also has to remember which project I left</li>
               </ul>
               <div class="plate-actions">
-                <a class="btn cyan" href="projects/original-portfolio.html">Open Case Study &rarr;</a>
+                <a class="btn cyan" href="projects/original-portfolio.html" aria-label="Open case study for The original portfolio">Open Case Study &rarr;</a>
               </div>
             </div>
           </div>
@@ -401,28 +423,84 @@
       <div>
         <p class="overline"><span class="pulse-dot" aria-hidden="true"></span>Development notes</p>
         <h2 id="approach-title">How I<br><em>work.</em></h2>
-        <p class="approach-sub">Every prototype begins with something I can feel and observe directly on the device — then map cleanly into deterministic state.</p>
+        <p class="approach-sub">The questions I take to the phone have changed. First I wanted to see what the sensors could tell me. Now I also want to know when a movement should mean nothing at all.</p>
+        <section id="questions" aria-labelledby="question-title" class="questions">
+    <h3 id="question-title">Follow a question</h3>
+    <details>
+      <summary>When should movement count?</summary>
+      <p>A pair of sensors can raise a suspicion. With a pen, the hard part is deciding which movements to ignore.</p>
+      <div><a class="text-link" href="projects/denim-detector.html#rule">Try Denim Detector &rarr;</a><a class="text-link" href="projects/creative-space.html#drawing">Pause the pen &rarr;</a></div>
+    </details><details>
+      <summary>What should an interface remember?</summary>
+      <p>A menu can remember that it’s open. A drawing tool can remember where I was. What would it take to remember why I was there?</p>
+      <div><a class="text-link" href="projects/original-portfolio.html#decision">2019 menu &rarr;</a><a class="text-link" href="projects/creative-space.html#decision">Creative Space &rarr;</a><a class="text-link" href="projects/ember.html#plate-sim">Ember &rarr;</a><a class="text-link" href="index.html#hearth">Hearth &rarr;</a></div>
+    </details><details>
+      <summary>When is there enough to act?</summary>
+      <p>I can look around Image without choosing a tool. I can also answer every required question in Ember and still have a reason to stop.</p>
+      <div><a class="text-link" href="projects/creative-space.html#journey">Choosing Canvas &rarr;</a><a class="text-link" href="projects/ember.html#warrant">Compare two tests &rarr;</a></div>
+    </details><details>
+      <summary>Where do I want the last word?</summary>
+      <p>Trapp lets me revise a suggestion. In Creative Space I had to challenge a successful build.</p>
+      <div><a class="text-link" href="projects/denim-detector.html#intent">A proposed message &rarr;</a><a class="text-link" href="projects/trapp.html#decision">Trapp’s choices &rarr;</a><a class="text-link" href="projects/creative-space.html#pinch">Test the pinch &rarr;</a></div>
+    </details>
+  </section>
+        <section class="report-links" id="reports" aria-labelledby="report-title">
+    <p class="overline">Creative Space · PDF</p>
+    <h2 id="report-title">Examination report</h2>
+    <div><a class="btn ghost" lang="sv" hreflang="sv" href="reports/Creative-Space-Examensrapport-Marcus-Mobark-SV.pdf?v=82292b10ba6d" target="_blank" rel="noopener">Svenska <span aria-hidden="true">↗</span></a>
+    <a class="btn ghost" hreflang="en" href="reports/Creative-Space-Examination-Report-Marcus-Mobark.pdf?v=98e38ff04a8e" target="_blank" rel="noopener">English <span aria-hidden="true">↗</span></a></div>
+  </section>
       </div>
       <div class="method-cards">
         <article class="method-card">
           <div class="m-num">01 / OBSERVABILITY</div>
-          <h3>Start with something I can observe.</h3>
-          <p>For Denim Detector, that meant putting the light level and the movement reading on screen together. I could change one condition and see why the alert appeared.</p>
+          <h3>Leave the readings on screen.</h3>
+          <p>Denim Detector’s red screen started as a way to tune two thresholds. Try it with the light just above 3 lx. No amount of movement should set off the alert. The red stayed. So did the question of what the person meant to do.</p>
+
           <a class="text-link" href="projects/denim-detector.html#rule">Try the sensor rule &rarr;</a>
         </article>
         <article class="method-card">
-          <div class="m-num">02 / STATE GRAMMAR</div>
+          <div class="m-num">02 / State</div>
           <h3>Draw the transitions.</h3>
-          <p>In Creative Space, two states looked like one in the menu code. Mapping what a person could see gave me a way to distinguish opening a space from selecting a tool.</p>
+          <p>Two frames in the Creative Space gesture map show Image. In one I was looking at the tools. In the next I’d chosen Canvas. I wanted the light to respond to a pinch in only one of those frames. Putting them side by side gave us a rule we could take back to the code.</p>
+
           <a class="text-link" href="projects/creative-space.html#decision">Read the design decision &rarr;</a>
         </article>
         <article class="method-card">
           <div class="m-num">03 / CONTINUITY</div>
           <h3>Test the way back.</h3>
-          <p>In Ember, arriving at the right screen was half the test. The other half was switching to Sparks and returning to the same thought, with its place in the collection intact.</p>
-          <a class="text-link amber" href="projects/ember.html#plate-sim">Try the round-trip plate test &rarr;</a>
+          <p>I kept four browser studies of Ember. In the third, the edge I’d used to open a collection was still there when I wanted to go back. I took that idea to Android and tried a detour. Would I still be in the same thought after visiting Sparks?</p>
+          <a class="text-link amber" href="projects/ember.html#plate-sim">Try the return journey &rarr;</a>
         </article>
+        <article class="method-card" id="intelligence">
+          <div class="m-num">04 / AI collaboration</div>
+          <h3>How I work with intelligence.</h3>
+          <p>I reviewed the gesture map with ChatGPT and took the questions into Antigravity. I wanted a pinch to open Canvas only once I’d chosen it. The agent changed the code. The release build passed. I picked up the phone, spread two fingers and went nowhere.</p>
+          <p>The agent traced a value the gesture handler had kept from startup. I tried the fix with the same two fingers. This time Canvas opened.</p>
+          <p>Sometimes Claude and I could move from a small change straight to the phone and back. Other times I needed a longer conversation to work out whether we were changing the right thing. Deciding when to stop patching, what to test and what I could stand behind was my part of both rhythms.</p>
+          <div class="method-actions"><a class="text-link" href="projects/creative-space.html#pinch">See what changed in Compose &rarr;</a>
+          <a class="text-link amber" href="#hearth">Follow the handoff &darr;</a></div>
+
+        </article>
+
       </div>
+    </div>
+  </section>
+  <section id="hearth" class="process-note" aria-labelledby="process-title">
+    <div class="wrap process-inner">
+      <div>
+        <p class="overline"><span class="pulse-dot" aria-hidden="true"></span>A question I keep coming back to</p>
+        <h2 id="process-title">What should survive <em>a handoff?</em></h2>
+        <p>In 2019 I needed one bit of information to work the menu. Was it open? By the time I was building Ember, that question had travelled quite a distance.</p>
+        <p>Imagine handing the next developer a note that says <em>“the build passed”</em>. It leaves out the bit where I chose Canvas, spread two fingers and went nowhere.</p>
+        <p>That’s a question I’m exploring with Hearth. When I move between a conversation, a coding agent and a phone, how do I carry the decision, the evidence and the question still open? Often the next developer is me, tomorrow morning.</p>
+      </div>
+      <nav class="process-links" aria-label="Follow the development questions">
+        <a href="projects/original-portfolio.html#decision"><span>2019 · dev0l</span><strong>How do I open a menu? &rarr;</strong></a>
+        <a href="projects/creative-space.html#decision"><span>Creative Space</span><strong>What does opening mean? &rarr;</strong></a>
+        <a href="projects/ember.html#plate-sim"><span>Ember</span><strong>What stays when I leave? &rarr;</strong></a>
+        <a href="#intelligence"><span>Hearth · In progress</span><strong>What do we carry forward? &uarr;</strong></a>
+      </nav>
     </div>
   </section></main>
   <footer id="contact">
@@ -430,7 +508,7 @@
       <div>
         <p class="overline amber"><span class="pulse-dot amber" aria-hidden="true"></span>Contact</p>
         <h2>Get in touch<span class="accent-stop">.</span></h2>
-        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; web developer in Sweden</p>
+        <p class="foot-sub">Marcus Mobark &middot; Mobile &amp; interaction developer in Sweden</p>
       </div>
       <div class="contact-list">
         <a class="email" href="mailto:marcus.mobark@gmail.com">marcus.mobark@gmail.com</a>
